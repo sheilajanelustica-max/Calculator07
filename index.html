@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="calc">
+  <div class="display">
+    <div id="expr"></div>
+    <div id="result"></div>
+  </div>
+  <div class="keys">
+    <button class="op" data-act="clear">AC</button>
+    <button class="op" data-act="back" aria-label="Backspace">⌫</button>
+    <button class="op" data-act="sign">+/−</button>
+    <button class="op" data-v="÷">÷</button>
+
+    <button data-v="7">7</button><button data-v="8">8</button><button data-v="9">9</button>
+    <button class="op" data-v="×">×</button>
+
+    <button data-v="4">4</button><button data-v="5">5</button><button data-v="6">6</button>
+    <button class="op" data-v="−">−</button>
+
+    <button data-v="1">1</button><button data-v="2">2</button><button data-v="3">3</button>
+    <button class="op" data-v="+">+</button>
+
+    <button data-v="%">%</button><button data-v="0">0</button><button data-v=".">.</button>
+    <button class="eq" data-act="equals">=</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
